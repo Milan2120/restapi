@@ -1,0 +1,13 @@
+meta {
+  name: Create Book
+  type: http
+}
+
+post {
+  url: {{baseUrl}}/books
+  headers: {
+    Content-Type: application/json
+  }
+  body: json
+  json: {"title":"Test Book","isbn":"9780000000000","price":1234.50,"cover_url":"https://example.com/test.jpg","summary":"Short summary.","author_id":1,"publisher_id":1,"category_id":1}
+}

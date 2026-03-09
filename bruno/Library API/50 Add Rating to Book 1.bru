@@ -1,0 +1,13 @@
+meta {
+  name: Add Rating to Book 1
+  type: http
+}
+
+post {
+  url: {{baseUrl}}/books/1/ratings
+  headers: {
+    Content-Type: application/json
+  }
+  body: json
+  json: {"score":5}
+}

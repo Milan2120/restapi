@@ -1,0 +1,13 @@
+meta {
+  name: Create Category
+  type: http
+}
+
+post {
+  url: {{baseUrl}}/categories
+  headers: {
+    Content-Type: application/json
+  }
+  body: json
+  json: {"name":"Test Category"}
+}

@@ -1,0 +1,13 @@
+meta {
+  name: Update Author 1
+  type: http
+}
+
+patch {
+  url: {{baseUrl}}/authors/1
+  headers: {
+    Content-Type: application/json
+  }
+  body: json
+  json: {"bio":"Updated bio."}
+}

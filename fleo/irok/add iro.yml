@@ -1,0 +1,22 @@
+info:
+  name: add iro
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:8000/authors
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Teszt Író",
+        "bio": "Rövid bemutatás."
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

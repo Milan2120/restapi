@@ -1,0 +1,13 @@
+meta {
+  name: Create Publisher
+  type: http
+}
+
+post {
+  url: {{baseUrl}}/publishers
+  headers: {
+    Content-Type: application/json
+  }
+  body: json
+  json: {"name":"Test Publisher"}
+}

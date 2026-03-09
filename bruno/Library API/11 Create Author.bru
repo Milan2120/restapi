@@ -1,0 +1,13 @@
+meta {
+  name: Create Author
+  type: http
+}
+
+post {
+  url: {{baseUrl}}/authors
+  headers: {
+    Content-Type: application/json
+  }
+  body: json
+  json: {"name":"Test Author","bio":"Short bio."}
+}
